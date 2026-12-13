@@ -1,9 +1,10 @@
 # Liofilización de Alimentos de Producción Local en Tierra del Fuego
 ### PID PP9884 — UTN Facultad Regional Tierra del Fuego
 
-[![Estado del proyecto](https://img.shields.io/badge/Estado-En%20ejecución%20(prórroga)-blue)](https://github.com/QA3DS)
+[![Estado del proyecto](https://img.shields.io/badge/Estado-Ejecución%20finalizada%2003%2F2026%20·%20informe%20de%20cierre%20en%20revisión-blue)](preprint/informe_cierre.pdf)
+[![Web](https://img.shields.io/badge/Web-qa3ds.github.io-green)](https://qa3ds.github.io)
 [![UTN FRTDF](https://img.shields.io/badge/Institución-UTN%20FRTDF-lightgrey)](https://frtdf.utn.edu.ar)
-[![Grupo QA3DS](https://img.shields.io/badge/Grupo-QA3DS-green)](https://github.com/QA3DS)
+[![Grupo QA3DS](https://img.shields.io/badge/Grupo-QA3DS-green)](https://qa3ds.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-QA3DS-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/company/qu%C3%ADmica-aplicada-al-ambiente-los-alimentos-y-el-desarrollo-sostenible)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-QA3DS_Lab-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/lab/Quimica-aplicada-al-Ambiente-los-Alimentos-y-el-Desarrollo-Sostenible-Ariel-Lujan-Giamportone)
 
@@ -17,7 +18,7 @@ Este repositorio documenta el **Proyecto de Investigación y Desarrollo (PID PP9
 
 El proyecto estudia la aplicación del proceso de **liofilización (freeze-drying)** para la conservación y valorización de productos alimentarios locales de la Patagonia Austral, con foco en el desarrollo de protocolos reproducibles para productores regionales.
 
-**Período:** 2023–2026 (con prórroga — DISPOSICIÓN-1-2025-PRORROGA-PP9884)
+**Período:** 01/04/2023 – 31/03/2025, prorrogado hasta el 31/03/2026 (Disposición SCyT N.º 0001/2025). La ejecución financiada terminó; el informe de cierre está en revisión y el análisis de la matriz ruibarbo continúa (ver `docs/gestion/`).
 **Código SICyT:** PAPPTF0009884
 
 ---
@@ -123,7 +124,7 @@ GRUPO D — EMERGENTES
   D4 Dashboard integral del proyecto    ✅ Completado
 ```
 
-👉 Ver el [tablero del proyecto](../../projects) para el estado en tiempo real.
+Estado de los entregables según el último seguimiento del proyecto; el detalle está en `docs/entregables/` y en el informe de cierre.
 
 ---
 
@@ -132,34 +133,25 @@ GRUPO D — EMERGENTES
 ```
 /
 ├── README.md
-├── resultados_clave.md                    ← resumen de resultados estadísticos
+├── resultados_clave.md                    ← resumen de resultados estadísticos (generado del notebook)
+├── analisis_experimentos_compilado.ipynb  ← análisis completo: 261 observaciones, Page, ANOVA, Kruskal-Wallis
 ├── docs/
-│   ├── protocolos/
-│   │   ├── protocolo-ruibarbo-v1.md       ← A2 (en redacción)
-│   │   └── protocolo-humedad-gravimetrico.md
-│   ├── entregables/
-│   │   ├── A2-protocolo-ruibarbo.md
-│   │   ├── A5-resultados-ruibarbo.md
-│   │   ├── B1-manual-tecnico.md
-│   │   ├── B2-informe-final.md
-│   │   └── metodologia-estadistica.md
-│   └── normativa/
-│       └── A1-marco-normativo.md
-├── dashboard/
-│   ├── etl.py                             ← pipeline Excel → SQLite
-│   ├── app.py                             ← aplicación Dash (4 pestañas)
-│   ├── pid_liofilizados.db                ← base SQLite (15 tablas)
-│   ├── run.bat                            ← script de ejecución
-│   └── README.md                          ← documentación del dashboard
-├── data/
-│   └── experimentos/
-│       ├── exp1-dic2023/
-│       ├── exp2-may2024/
-│       └── exp3-oct2024/
+│   ├── protocolos/SOP-LIO-RUI-v1.md       ← procedimiento operativo de liofilización de ruibarbo
+│   ├── entregables/                       ← A2, A5, B1, B2
+│   ├── B1-manual-tecnico-economico.md
+│   ├── metodologia-estadistica.md
+│   └── gestion/                           ← presupuestos y gestiones de análisis externos
+├── dashboard/                             ← ETL (Excel → SQLite) y app Dash de 4 pestañas
 ├── figuras/                               ← 6 figuras PNG del análisis
-└── scripts/
-    └── proyecto_liofilizados_data.ipynb
+├── preprint/
+│   ├── main.tex · main.pdf                ← preprint sobre la cinética de liofilización (marzo 2026)
+│   ├── informe_cierre.tex · .pdf          ← informe de cierre del PID (borrador en revisión)
+│   └── referencias.bib
+└── .github/ISSUE_TEMPLATE/                ← plantillas de reporte de avance y de solicitud de insumos
 ```
+
+Las planillas de datos originales no están en el repositorio; la base SQLite del dashboard se genera con
+`dashboard/etl.py` (ver `dashboard/README.md`).
 
 ---
 
@@ -187,6 +179,10 @@ GRUPO D — EMERGENTES
 
 ## Publicaciones y presentaciones
 
+- **Preprint** — *Cinética de liofilización de ruibarbo patagónico (Rheum rhabarbarum L.): efecto del pretratamiento
+  térmico sobre la velocidad de secado y el tiempo óptimo de proceso* (versión preliminar, marzo 2026, sin revisión
+  por pares): [`preprint/main.pdf`](preprint/main.pdf)
+- **Informe de cierre del PID** (borrador en revisión): [`preprint/informe_cierre.pdf`](preprint/informe_cierre.pdf)
 - **La Lupa** — 2 artículos de divulgación redactados (pendientes de envío)
 - **Jornadas CyT UTN FRTDF** — Presentación oct 2023
 - **Colegio de Ingenieros TDF** — Poster QA3DS
@@ -198,7 +194,7 @@ GRUPO D — EMERGENTES
 
 **Director del proyecto:** Ing. Pesq. Ariel Luján Giamportone
 **Institución:** UTN Facultad Regional Tierra del Fuego
-**Grupo QA3DS:** [GitHub](https://github.com/QA3DS) · [LinkedIn](https://www.linkedin.com/company/qu%C3%ADmica-aplicada-al-ambiente-los-alimentos-y-el-desarrollo-sostenible) · [ResearchGate](https://www.researchgate.net/lab/Quimica-aplicada-al-Ambiente-los-Alimentos-y-el-Desarrollo-Sostenible-Ariel-Lujan-Giamportone)
+**Grupo QA3DS:** [Web](https://qa3ds.github.io) · [GitHub](https://github.com/QA3DS) · [LinkedIn](https://www.linkedin.com/company/qu%C3%ADmica-aplicada-al-ambiente-los-alimentos-y-el-desarrollo-sostenible) · [ResearchGate](https://www.researchgate.net/lab/Quimica-aplicada-al-Ambiente-los-Alimentos-y-el-Desarrollo-Sostenible-Ariel-Lujan-Giamportone)
 
 ---
 
